@@ -1,7 +1,3 @@
-
-// SpendWise — Personal Expense Tracker
-// Data is stored locally in your browser.
-
 const STORAGE_KEY = "spendwiseTransactions";
 const BUDGET_KEY = "spendwiseBudget";
 
