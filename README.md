@@ -73,5 +73,3 @@ This project was developed as an individual Web Development semester-end project
 GitHub: https://github.com/BONNY-io
 
 ---
-
-⭐ If you find this project useful, consider giving the repository a star!
