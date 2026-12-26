@@ -68,7 +68,7 @@ This project was developed as an individual Web Development semester-end project
 
 ## 👨‍💻 Author
 
-**BONNY-io**
+**Sourasish Roy choudhury**
 
 GitHub: https://github.com/BONNY-io
 
